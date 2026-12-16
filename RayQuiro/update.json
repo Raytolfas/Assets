@@ -1,7 +1,7 @@
 {
-  "version": "1.4",
-  "downloadUrl": "https://github.com/Raytolfas/RayQuiro/releases/download/v1.4/rqio.exe",
-  "download_url": "https://github.com/Raytolfas/RayQuiro/releases/download/v1.4/rqio.exe",
-  "linux_url": "https://github.com/Raytolfas/RayQuiro/releases/download/v1.4/rqio",
-  "macos_url": "https://github.com/Raytolfas/RayQuiro/releases/download/v1.4/rqio-macos"
+  "version": "1.5",
+  "downloadUrl": "https://github.com/Raytolfas/RayQuiro/releases/download/v1.5/rqio.exe",
+  "download_url": "https://github.com/Raytolfas/RayQuiro/releases/download/v1.5/rqio.exe",
+  "linux_url": "https://github.com/Raytolfas/RayQuiro/releases/download/v1.5/rqio",
+  "macos_url": "https://github.com/Raytolfas/RayQuiro/releases/download/v1.5/rqio-macos"
 }
