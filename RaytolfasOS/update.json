@@ -2,8 +2,8 @@
   "version": "v26.12.0",
   "download_url": "https://dl.raytolfas.cc/raytolfas-os-d1.iso",
   "changelog": "Raytolfas OS D1 v26.12.0: Hybrid icons, Fruktur glass lockscreen clock, Materia Dark theme, Gwenview, DNS switcher, system diagnostics, safe tar.zst OTA patches, and APT pinning fix.",
-  "patch_version": "v26.12.0",
-  "patch_url": "https://github.com/Raytolfas/OS/releases/download/v26.12.0/raytolfas-os-d1-patch-v26.12.0_amd64.tar.zst",
-  "patch_sha256": "d50f74f36c35bc6b7adb0341394a6194d8437ff09943fa96e9a34225362b27aa",
-  "patch_changelog": "Initial v26.12.0 patch."
+  "patch_version": "v26.12.1",
+  "patch_url": "https://github.com/Raytolfas/OS/releases/download/v26.12.1/raytolfas-os-d1-patch-v26.12.1_amd64.tar.zst",
+  "patch_sha256": "3d08e25bfad0e3b419da2c7a4c385ea9157f9f75f8aa6e4614c443de887e7067",
+  "patch_changelog": "Fix Control Center"
 }
