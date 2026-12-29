@@ -1,9 +1,9 @@
 {
-  "version": "v26.12.0",
+  "version": "v26.12.2",
   "download_url": "https://dl.raytolfas.cc/raytolfas-os-d1.iso",
-  "changelog": "Raytolfas OS D1 v26.12.0: Hybrid icons, Fruktur glass lockscreen clock, Materia Dark theme, Gwenview, DNS switcher, system diagnostics, safe tar.zst OTA patches, and APT pinning fix.",
-  "patch_version": "v26.12.1",
-  "patch_url": "https://github.com/Raytolfas/OS/releases/download/v26.12.1/raytolfas-os-d1-patch-v26.12.1_amd64.tar.zst",
-  "patch_sha256": "3d08e25bfad0e3b419da2c7a4c385ea9157f9f75f8aa6e4614c443de887e7067",
-  "patch_changelog": "Fix Control Center"
+  "changelog": "Raytolfas OS D1 v26.12.2: Fixed Wayland login hang after NVIDIA install, added CachyOS kernel header guard and Repair GPU & Login tool, fixed Btrfs rollback for GRUB subvol=@.",
+  "patch_version": "v26.12.2",
+  "patch_url": "https://github.com/Raytolfas/OS/releases/download/v26.12.2/raytolfas-os-d1-patch-v26.12.2_amd64.tar.zst",
+  "patch_sha256": "1ef7767ebbbe37c7c01bd64a35e762b7ce0b18893703ec0321237ecad138e1b5",
+  "patch_changelog": "Fixed Wayland login hang, GPU driver guard & repair, and Btrfs rollback for GRUB subvol=@."
 }
